@@ -1,0 +1,5 @@
+Trello board OG
+https://trello.com/b/38g2ykhd/alura-store-latam
+
+Base repository OG
+https://github.com/alura-es-cursos/challenge1-data-science-latam
