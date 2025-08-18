@@ -3,3 +3,6 @@ Original trello board
 
 Original base repository
     https://github.com/alura-es-cursos/challenge1-data-science-latam
+
+Guia de entrega de challenge
+    https://www.youtube.com/watch?v=HzHoeBy6YGI
