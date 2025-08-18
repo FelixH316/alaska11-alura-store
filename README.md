@@ -1,4 +1,43 @@
-# Challenge 01 Alura Store
-This repository shows a basic project using the most basic concepts of python applied to data science
+# Challenge 2 Alura Store by Felix A
 
-By Felix Armenta
+## Description
+This is a challenge from the Oracle Next Education Program ONE G8.
+
+## Table of Contents
+- [Installation](#installation)
+- [Usage](#usage)
+- [Features](#features)
+- [Configuration](#configuration)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+## Installation
+Steps to install and set up your project.
+```bash
+# There is no installation required.
+```
+
+## Usage
+Instructions on how to use the project with examples.
+- Look at the right and open the deployment link.
+- Type the name of a friend in the text field and press the "Add" button.
+- Add as much friends as you want.
+- When you're ready hit the "raffle a buddy" button and see who is your secret friend.
+
+## Features
+- Feature 1
+- Feature 2
+- Feature 3
+
+## Configuration
+Explain any configuration options and environment variables.
+
+## Contributing
+Guidelines for contributing to the project.
+
+## License
+GPL V3
+
+## Contact
+Feel free to reach me out at https://www.linkedin.com/in/felix-armenta-embedded/ 
